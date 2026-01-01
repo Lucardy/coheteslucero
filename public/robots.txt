@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /carrito
+Disallow: /productos/crear
+Disallow: /productos/editar/
+
+# Sitemap
+Sitemap: /sitemap.xml
+
+# Crawl-delay (opcional, para ser amigable con los servidores)
+Crawl-delay: 1
+
+

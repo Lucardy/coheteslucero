@@ -1,0 +1,42 @@
+/* Importar fuentes de Google Fonts para consistencia */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+html {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 50%, #16213e 100%);
+  background-attachment: fixed;
+  color: #ffffff;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
+}
+
+a { color: inherit; }
+button { border-radius: 10px; }
+
+/* Estilos globales para labels de formularios */
+.form-label,
+.ui-input-label,
+.ui-textarea-label,
+.ui-select-label,
+.ui-radio-label {
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 0.5rem;
+    display: block;
+    font-size: 0.95rem;
+    letter-spacing: 0.2px;
+}
+

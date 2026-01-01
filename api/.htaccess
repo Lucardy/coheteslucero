@@ -1,0 +1,25 @@
+# Configuración para la API PHP
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /api/
+  
+  # Permitir acceso a archivos PHP directamente
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  
+  # Si no es un archivo, devolver 404
+  RewriteRule . - [R=404,L]
+</IfModule>
+
+# Headers CORS se manejan en PHP (cors.php) para permitir orígenes específicos
+# No establecer CORS aquí ya que PHP maneja el origen dinámicamente
+
+# Prevenir listado de directorios
+Options -Indexes
+
+# Proteger archivos sensibles
+<FilesMatch "\.(env|log|ini|conf)$">
+  Order allow,deny
+  Deny from all
+</FilesMatch>
+
